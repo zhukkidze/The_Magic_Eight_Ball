@@ -87,3 +87,17 @@ git push origin main
 
 Review the second git status before committing—it should show else if.js as deleted. 
 If it lists other changes you don’t intend to include, stop before committing.
+
+=============================================
+To see the files currently on GitHub, open the VS Code terminal in your project folder and run:
+
+git fetch origin
+git ls-tree -r --name-only origin/main
+
+
+git fetch origin refreshes your local information about GitHub. The second command lists files in the remote main branch.
+To confirm which GitHub repository is connected:
+
+git remote -v
+
+Look for the GitHub URL next to origin.
