@@ -1,0 +1,20 @@
+Open the project folder in VS Code, then open Terminal → New Terminal.
+
+Check that GitHub CLI is installed:
+
+gh --version
+
+================
+Sign in to GitHub:
+gh auth login
+==================
+Check your project’s Git status:
+git status
+================================
+If it says this isn’t a Git repository, initialize it:
+git init -b main
+=======================================================
+Stage and commit your project files. First review git status to make sure you aren’t including secrets or unwanted files:
+git add .
+git commit -m "Initial commit"
+================================
