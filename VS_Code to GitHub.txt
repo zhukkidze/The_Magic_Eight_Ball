@@ -73,3 +73,17 @@ git push origin main
 git add -A stages both the removed files and any new files at their destination. Check the second git status before committing to 
 confirm it shows the changes you intend. If the files were moved to another folder inside this project,
 GitHub will show them in that new location; if moved outside the project, GitHub will remove them from the repository.
+
+======================================
+1. Deleting files from folder. Follow the steps.
+
+cd "D:\codecademy\JS_files\The_Magic_Eight_Ball"
+git status
+Remove-Item -LiteralPath ".\else if.js"
+git add -A
+git status
+git commit -m "Delete else if file"
+git push origin main
+
+Review the second git status before committing—it should show else if.js as deleted. 
+If it lists other changes you don’t intend to include, stop before committing.
