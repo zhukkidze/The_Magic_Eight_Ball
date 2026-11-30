@@ -18,3 +18,58 @@ Stage and commit your project files. First review git status to make sure you ar
 git add .
 git commit -m "Initial commit"
 ================================
+
+
+here we go again and VS Code agent helped me to list all commands that can execute via terminal(VS Code) to initialize repository and so on.
+===================
+1. Sign in to GitHub CLI once:
+gh auth login
+
+2. Go to the project folder:
+cd "D:\path\to\your\project"
+
+3. Check Git status:
+git status
+
+4. If it says this folder is not a Git repository, initialize it:
+git init -b main
+
+5. Stage the project files, then review what will be committed. Don’t include secrets or files you don’t want to publish:
+git add .
+git status
+
+6. Create the first commit:
+git commit -m "Initial commit"
+
+7. Create the GitHub repository and push your files:
+    a) Replace REPOSITORY_NAME with your preferred name. Use --public instead of --private if you want anyone to see it.
+gh repo create REPOSITORY_NAME --private --source=. --remote=origin --push
+
+===========================================================================
+
+Everyday updates
+1. Start by getting the latest GitHub changes onto your computer:
+
+cd "D:\path\to\your\project"
+git status
+git pull origin main
+
+2. Edit files in VS Code. Then send your local changes to GitHub:
+git status
+git add .
+git status
+git commit -m "Describe your changes"
+git push origin main
+
+=================================================
+
+In case you created directly in GitHub and you need to stage changes:
+git status
+git add -A
+git status
+git commit -m "Move text files"
+git push origin main
+
+git add -A stages both the removed files and any new files at their destination. Check the second git status before committing to 
+confirm it shows the changes you intend. If the files were moved to another folder inside this project,
+GitHub will show them in that new location; if moved outside the project, GitHub will remove them from the repository.
