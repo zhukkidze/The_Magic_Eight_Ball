@@ -10,7 +10,8 @@ if (randomNumber === 0) {
   eightBall = 'It is certain';
 } else if (randomNumber === 1) {
   eightBall = 'It is decidedly so';
-} else if (randomNumber === 2) {
+} else if
+ (randomNumber === 2) {
   eightBall = 'Reply hazy try again';
 } else if (randomNumber === 3) {
   eightBall = 'Cannot predict now';
